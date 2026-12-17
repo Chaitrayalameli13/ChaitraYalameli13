@@ -1,6 +1,15 @@
+Hi, I'm Chaitra Yalameli! 👋
 # 💫 About Me:
-i am BCA Student
+🎓 BCA Student | Aspiring Software Developer
 
+💻 Interested in Programming and Software Development.
+
+🚀 Skills: C, Python, Java, Data Structures, and Operating Systems.
+
+🌱 Always eager to learn new technologies and improve my coding skills.
+
+📚 Building my knowledge through coding practice and real-world projects.
+ 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/chaitra_yalameli) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Chaitra Yalameli) 
