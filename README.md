@@ -1,5 +1,5 @@
 Hi, I'm Chaitra Yalameli! 👋
-# 💫 About Me:
+
 🎓 BCA Student | Aspiring Software Developer
 
 💻 Interested in Programming and Software Development.
