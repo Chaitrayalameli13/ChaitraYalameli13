@@ -1,4 +1,4 @@
-                          # Hi, I'm Chaitra R Yalameli!👋
+### Hi, I'm Chaitra R Yalameli!👋
 
 🎓 BCA Student | Aspiring Software Developer
 
